@@ -1,1 +1,1 @@
-Bombomder
+Copyright © BOMBOMDER 2015
