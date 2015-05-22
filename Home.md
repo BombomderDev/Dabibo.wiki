@@ -1,1 +1,10 @@
-Welcome to the Dabibo wiki!
+Dabibo，你手腕上的一個小小奇幻世界。
+
+吵雜喧鬧的現實世界
+抬起手
+撥開小小奇幻世界的天空
+一窺裡面正在進行的故事
+
+小世界內的故事，亦是你的故事
+
+Watch the tiny world.
